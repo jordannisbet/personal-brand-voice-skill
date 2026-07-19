@@ -42,7 +42,7 @@ Give Claude a messy brain dump and a target platform. It writes in your voice. S
 
 ## How to install
 
-This skill is built for [Claude](https://claude.ai). To use it:
+This skill is built for [Claude](https://claude.ai). You can also upload it to ChatGPT as a Custom GPT. To use it:
 
 1. Download `SKILL.md` from this repository
 2. In Claude, go to **Settings → Skills** (or your team's skill library)
